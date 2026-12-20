@@ -1,0 +1,15 @@
+{
+  "fields": [
+    "customer"
+  ],
+  "rows": [
+    {
+      "customer": "sample",
+      "item": "mug"
+    },
+    {
+      "customer": "sample",
+      "item": "tea"
+    }
+  ]
+}
